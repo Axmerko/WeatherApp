@@ -16,6 +16,14 @@
 		144CD2022F02C1BC008B749E /* WeatherAppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 144CD2012F02C1BC008B749E /* WeatherAppTests.swift */; };
 		144CD20C2F02C1BC008B749E /* WeatherAppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 144CD20B2F02C1BC008B749E /* WeatherAppUITests.swift */; };
 		144CD20E2F02C1BC008B749E /* WeatherAppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 144CD20D2F02C1BC008B749E /* WeatherAppUITestsLaunchTests.swift */; };
+		144CD2252F03E5A6008B749E /* WeatherAppWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 144CD2242F03E5A6008B749E /* WeatherAppWatchApp.swift */; };
+		144CD2272F03E5A6008B749E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 144CD2262F03E5A6008B749E /* ContentView.swift */; };
+		144CD2292F03E5A8008B749E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 144CD2282F03E5A8008B749E /* Assets.xcassets */; };
+		144CD22C2F03E5A8008B749E /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 144CD22B2F03E5A8008B749E /* Preview Assets.xcassets */; };
+		144CD2362F03E5A9008B749E /* WeatherAppWatch_Watch_AppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 144CD2352F03E5A9008B749E /* WeatherAppWatch_Watch_AppTests.swift */; };
+		144CD2402F03E5A9008B749E /* WeatherAppWatch_Watch_AppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 144CD23F2F03E5A9008B749E /* WeatherAppWatch_Watch_AppUITests.swift */; };
+		144CD2422F03E5A9008B749E /* WeatherAppWatch_Watch_AppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 144CD2412F03E5A9008B749E /* WeatherAppWatch_Watch_AppUITestsLaunchTests.swift */; };
+		144CD2452F03E5A9008B749E /* WeatherAppWatch Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 144CD2222F03E5A6008B749E /* WeatherAppWatch Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -33,7 +41,42 @@
 			remoteGlobalIDString = 144CD1E72F02C1B8008B749E;
 			remoteInfo = WeatherApp;
 		};
+		144CD2322F03E5A8008B749E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 144CD1E02F02C1B8008B749E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 144CD2212F03E5A6008B749E;
+			remoteInfo = "WeatherAppWatch Watch App";
+		};
+		144CD23C2F03E5A9008B749E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 144CD1E02F02C1B8008B749E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 144CD2212F03E5A6008B749E;
+			remoteInfo = "WeatherAppWatch Watch App";
+		};
+		144CD2432F03E5A9008B749E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 144CD1E02F02C1B8008B749E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 144CD2212F03E5A6008B749E;
+			remoteInfo = "WeatherAppWatch Watch App";
+		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		144CD2492F03E5A9008B749E /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				144CD2452F03E5A9008B749E /* WeatherAppWatch Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		144CD1E82F02C1B8008B749E /* WeatherApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WeatherApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -48,6 +91,16 @@
 		144CD2072F02C1BC008B749E /* WeatherAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WeatherAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		144CD20B2F02C1BC008B749E /* WeatherAppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherAppUITests.swift; sourceTree = "<group>"; };
 		144CD20D2F02C1BC008B749E /* WeatherAppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherAppUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		144CD2222F03E5A6008B749E /* WeatherAppWatch Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "WeatherAppWatch Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		144CD2242F03E5A6008B749E /* WeatherAppWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherAppWatchApp.swift; sourceTree = "<group>"; };
+		144CD2262F03E5A6008B749E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		144CD2282F03E5A8008B749E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		144CD22B2F03E5A8008B749E /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		144CD2312F03E5A8008B749E /* WeatherAppWatch Watch AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "WeatherAppWatch Watch AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		144CD2352F03E5A9008B749E /* WeatherAppWatch_Watch_AppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherAppWatch_Watch_AppTests.swift; sourceTree = "<group>"; };
+		144CD23B2F03E5A9008B749E /* WeatherAppWatch Watch AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "WeatherAppWatch Watch AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		144CD23F2F03E5A9008B749E /* WeatherAppWatch_Watch_AppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherAppWatch_Watch_AppUITests.swift; sourceTree = "<group>"; };
+		144CD2412F03E5A9008B749E /* WeatherAppWatch_Watch_AppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherAppWatch_Watch_AppUITestsLaunchTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -72,6 +125,27 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		144CD21F2F03E5A6008B749E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		144CD22E2F03E5A8008B749E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		144CD2382F03E5A9008B749E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -81,6 +155,9 @@
 				144CD1EA2F02C1B8008B749E /* WeatherApp */,
 				144CD2002F02C1BC008B749E /* WeatherAppTests */,
 				144CD20A2F02C1BC008B749E /* WeatherAppUITests */,
+				144CD2232F03E5A6008B749E /* WeatherAppWatch Watch App */,
+				144CD2342F03E5A9008B749E /* WeatherAppWatch Watch AppTests */,
+				144CD23E2F03E5A9008B749E /* WeatherAppWatch Watch AppUITests */,
 				144CD1E92F02C1B8008B749E /* Products */,
 			);
 			sourceTree = "<group>";
@@ -91,6 +168,9 @@
 				144CD1E82F02C1B8008B749E /* WeatherApp.app */,
 				144CD1FD2F02C1BC008B749E /* WeatherAppTests.xctest */,
 				144CD2072F02C1BC008B749E /* WeatherAppUITests.xctest */,
+				144CD2222F03E5A6008B749E /* WeatherAppWatch Watch App.app */,
+				144CD2312F03E5A8008B749E /* WeatherAppWatch Watch AppTests.xctest */,
+				144CD23B2F03E5A9008B749E /* WeatherAppWatch Watch AppUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -98,11 +178,12 @@
 		144CD1EA2F02C1B8008B749E /* WeatherApp */ = {
 			isa = PBXGroup;
 			children = (
+				144CD21D2F03E329008B749E /* Services */,
+				144CD21C2F03E31E008B749E /* ViewModel */,
+				144CD21B2F03E317008B749E /* View */,
+				144CD21A2F03E30E008B749E /* Model */,
 				144CD1EB2F02C1B8008B749E /* WeatherAppApp.swift */,
-				144CD1ED2F02C1B8008B749E /* ContentView.swift */,
 				144CD1EF2F02C1BC008B749E /* Assets.xcassets */,
-				144CD1F42F02C1BC008B749E /* Persistence.swift */,
-				144CD1F62F02C1BC008B749E /* WeatherApp.xcdatamodeld */,
 				144CD1F12F02C1BC008B749E /* Preview Content */,
 			);
 			path = WeatherApp;
@@ -133,6 +214,73 @@
 			path = WeatherAppUITests;
 			sourceTree = "<group>";
 		};
+		144CD21A2F03E30E008B749E /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				144CD1F42F02C1BC008B749E /* Persistence.swift */,
+				144CD1F62F02C1BC008B749E /* WeatherApp.xcdatamodeld */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		144CD21B2F03E317008B749E /* View */ = {
+			isa = PBXGroup;
+			children = (
+				144CD1ED2F02C1B8008B749E /* ContentView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		144CD21C2F03E31E008B749E /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		144CD21D2F03E329008B749E /* Services */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		144CD2232F03E5A6008B749E /* WeatherAppWatch Watch App */ = {
+			isa = PBXGroup;
+			children = (
+				144CD2242F03E5A6008B749E /* WeatherAppWatchApp.swift */,
+				144CD2262F03E5A6008B749E /* ContentView.swift */,
+				144CD2282F03E5A8008B749E /* Assets.xcassets */,
+				144CD22A2F03E5A8008B749E /* Preview Content */,
+			);
+			path = "WeatherAppWatch Watch App";
+			sourceTree = "<group>";
+		};
+		144CD22A2F03E5A8008B749E /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				144CD22B2F03E5A8008B749E /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		144CD2342F03E5A9008B749E /* WeatherAppWatch Watch AppTests */ = {
+			isa = PBXGroup;
+			children = (
+				144CD2352F03E5A9008B749E /* WeatherAppWatch_Watch_AppTests.swift */,
+			);
+			path = "WeatherAppWatch Watch AppTests";
+			sourceTree = "<group>";
+		};
+		144CD23E2F03E5A9008B749E /* WeatherAppWatch Watch AppUITests */ = {
+			isa = PBXGroup;
+			children = (
+				144CD23F2F03E5A9008B749E /* WeatherAppWatch_Watch_AppUITests.swift */,
+				144CD2412F03E5A9008B749E /* WeatherAppWatch_Watch_AppUITestsLaunchTests.swift */,
+			);
+			path = "WeatherAppWatch Watch AppUITests";
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -143,10 +291,12 @@
 				144CD1E42F02C1B8008B749E /* Sources */,
 				144CD1E52F02C1B8008B749E /* Frameworks */,
 				144CD1E62F02C1B8008B749E /* Resources */,
+				144CD2492F03E5A9008B749E /* Embed Watch Content */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				144CD2442F03E5A9008B749E /* PBXTargetDependency */,
 			);
 			name = WeatherApp;
 			productName = WeatherApp;
@@ -189,6 +339,59 @@
 			productReference = 144CD2072F02C1BC008B749E /* WeatherAppUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		144CD2212F03E5A6008B749E /* WeatherAppWatch Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 144CD2462F03E5A9008B749E /* Build configuration list for PBXNativeTarget "WeatherAppWatch Watch App" */;
+			buildPhases = (
+				144CD21E2F03E5A6008B749E /* Sources */,
+				144CD21F2F03E5A6008B749E /* Frameworks */,
+				144CD2202F03E5A6008B749E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "WeatherAppWatch Watch App";
+			productName = "WeatherAppWatch Watch App";
+			productReference = 144CD2222F03E5A6008B749E /* WeatherAppWatch Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		144CD2302F03E5A8008B749E /* WeatherAppWatch Watch AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 144CD24A2F03E5A9008B749E /* Build configuration list for PBXNativeTarget "WeatherAppWatch Watch AppTests" */;
+			buildPhases = (
+				144CD22D2F03E5A8008B749E /* Sources */,
+				144CD22E2F03E5A8008B749E /* Frameworks */,
+				144CD22F2F03E5A8008B749E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				144CD2332F03E5A8008B749E /* PBXTargetDependency */,
+			);
+			name = "WeatherAppWatch Watch AppTests";
+			productName = "WeatherAppWatch Watch AppTests";
+			productReference = 144CD2312F03E5A8008B749E /* WeatherAppWatch Watch AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		144CD23A2F03E5A9008B749E /* WeatherAppWatch Watch AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 144CD24D2F03E5A9008B749E /* Build configuration list for PBXNativeTarget "WeatherAppWatch Watch AppUITests" */;
+			buildPhases = (
+				144CD2372F03E5A9008B749E /* Sources */,
+				144CD2382F03E5A9008B749E /* Frameworks */,
+				144CD2392F03E5A9008B749E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				144CD23D2F03E5A9008B749E /* PBXTargetDependency */,
+			);
+			name = "WeatherAppWatch Watch AppUITests";
+			productName = "WeatherAppWatch Watch AppUITests";
+			productReference = 144CD23B2F03E5A9008B749E /* WeatherAppWatch Watch AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -210,6 +413,17 @@
 						CreatedOnToolsVersion = 14.3.1;
 						TestTargetID = 144CD1E72F02C1B8008B749E;
 					};
+					144CD2212F03E5A6008B749E = {
+						CreatedOnToolsVersion = 14.3.1;
+					};
+					144CD2302F03E5A8008B749E = {
+						CreatedOnToolsVersion = 14.3.1;
+						TestTargetID = 144CD2212F03E5A6008B749E;
+					};
+					144CD23A2F03E5A9008B749E = {
+						CreatedOnToolsVersion = 14.3.1;
+						TestTargetID = 144CD2212F03E5A6008B749E;
+					};
 				};
 			};
 			buildConfigurationList = 144CD1E32F02C1B8008B749E /* Build configuration list for PBXProject "WeatherApp" */;
@@ -228,6 +442,9 @@
 				144CD1E72F02C1B8008B749E /* WeatherApp */,
 				144CD1FC2F02C1BC008B749E /* WeatherAppTests */,
 				144CD2062F02C1BC008B749E /* WeatherAppUITests */,
+				144CD2212F03E5A6008B749E /* WeatherAppWatch Watch App */,
+				144CD2302F03E5A8008B749E /* WeatherAppWatch Watch AppTests */,
+				144CD23A2F03E5A9008B749E /* WeatherAppWatch Watch AppUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -250,6 +467,29 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		144CD2052F02C1BC008B749E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		144CD2202F03E5A6008B749E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				144CD22C2F03E5A8008B749E /* Preview Assets.xcassets in Resources */,
+				144CD2292F03E5A8008B749E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		144CD22F2F03E5A8008B749E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		144CD2392F03E5A9008B749E /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -287,6 +527,32 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		144CD21E2F03E5A6008B749E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				144CD2272F03E5A6008B749E /* ContentView.swift in Sources */,
+				144CD2252F03E5A6008B749E /* WeatherAppWatchApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		144CD22D2F03E5A8008B749E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				144CD2362F03E5A9008B749E /* WeatherAppWatch_Watch_AppTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		144CD2372F03E5A9008B749E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				144CD2402F03E5A9008B749E /* WeatherAppWatch_Watch_AppUITests.swift in Sources */,
+				144CD2422F03E5A9008B749E /* WeatherAppWatch_Watch_AppUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -299,6 +565,21 @@
 			isa = PBXTargetDependency;
 			target = 144CD1E72F02C1B8008B749E /* WeatherApp */;
 			targetProxy = 144CD2082F02C1BC008B749E /* PBXContainerItemProxy */;
+		};
+		144CD2332F03E5A8008B749E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 144CD2212F03E5A6008B749E /* WeatherAppWatch Watch App */;
+			targetProxy = 144CD2322F03E5A8008B749E /* PBXContainerItemProxy */;
+		};
+		144CD23D2F03E5A9008B749E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 144CD2212F03E5A6008B749E /* WeatherAppWatch Watch App */;
+			targetProxy = 144CD23C2F03E5A9008B749E /* PBXContainerItemProxy */;
+		};
+		144CD2442F03E5A9008B749E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 144CD2212F03E5A6008B749E /* WeatherAppWatch Watch App */;
+			targetProxy = 144CD2432F03E5A9008B749E /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -420,6 +701,7 @@
 		144CD2122F02C1BC008B749E /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
@@ -448,6 +730,7 @@
 		144CD2132F02C1BC008B749E /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
@@ -545,6 +828,142 @@
 			};
 			name = Release;
 		};
+		144CD2472F03E5A9008B749E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"WeatherAppWatch Watch App/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = WeatherAppWatch;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = cz.mendelu.WeatherApp;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cz.mendelu.WeatherApp.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 9.4;
+			};
+			name = Debug;
+		};
+		144CD2482F03E5A9008B749E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"WeatherAppWatch Watch App/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = WeatherAppWatch;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = cz.mendelu.WeatherApp;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cz.mendelu.WeatherApp.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 9.4;
+			};
+			name = Release;
+		};
+		144CD24B2F03E5A9008B749E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "cz.mendelu.WeatherAppWatch-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WeatherAppWatch Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WeatherAppWatch Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 9.4;
+			};
+			name = Debug;
+		};
+		144CD24C2F03E5A9008B749E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "cz.mendelu.WeatherAppWatch-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WeatherAppWatch Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WeatherAppWatch Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 9.4;
+			};
+			name = Release;
+		};
+		144CD24E2F03E5A9008B749E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "cz.mendelu.WeatherAppWatch-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "WeatherAppWatch Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 9.4;
+			};
+			name = Debug;
+		};
+		144CD24F2F03E5A9008B749E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "cz.mendelu.WeatherAppWatch-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "WeatherAppWatch Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 9.4;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -580,6 +999,33 @@
 			buildConfigurations = (
 				144CD2182F02C1BC008B749E /* Debug */,
 				144CD2192F02C1BC008B749E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		144CD2462F03E5A9008B749E /* Build configuration list for PBXNativeTarget "WeatherAppWatch Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				144CD2472F03E5A9008B749E /* Debug */,
+				144CD2482F03E5A9008B749E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		144CD24A2F03E5A9008B749E /* Build configuration list for PBXNativeTarget "WeatherAppWatch Watch AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				144CD24B2F03E5A9008B749E /* Debug */,
+				144CD24C2F03E5A9008B749E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		144CD24D2F03E5A9008B749E /* Build configuration list for PBXNativeTarget "WeatherAppWatch Watch AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				144CD24E2F03E5A9008B749E /* Debug */,
+				144CD24F2F03E5A9008B749E /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
