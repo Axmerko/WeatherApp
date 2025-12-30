@@ -71,9 +71,7 @@ struct ContentView: View {
             }
             // Zobrazení modálního okna (Sheet)
             .sheet(isPresented: $showingAddCity) {
-                // Zde později vložíme AddCityView
-                Text("Tady bude formulář pro přidání města")
-                    .presentationDetents([.medium, .large]) // Aby to vypadalo jako karta
+                AddCityView(context: viewContext)
             }
         }
     }
