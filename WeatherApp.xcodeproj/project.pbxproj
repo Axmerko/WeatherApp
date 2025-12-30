@@ -29,6 +29,7 @@
 		144CD2552F03E93B008B749E /* WeatherButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 144CD2542F03E93B008B749E /* WeatherButtonStyle.swift */; };
 		144CD2572F03E9BE008B749E /* AddCityViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 144CD2562F03E9BE008B749E /* AddCityViewModel.swift */; };
 		144CD2592F03EA15008B749E /* AddCityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 144CD2582F03EA15008B749E /* AddCityView.swift */; };
+		144CD25B2F03EDBD008B749E /* WeatherService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 144CD25A2F03EDBD008B749E /* WeatherService.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -111,6 +112,7 @@
 		144CD2542F03E93B008B749E /* WeatherButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherButtonStyle.swift; sourceTree = "<group>"; };
 		144CD2562F03E9BE008B749E /* AddCityViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddCityViewModel.swift; sourceTree = "<group>"; };
 		144CD2582F03EA15008B749E /* AddCityView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddCityView.swift; sourceTree = "<group>"; };
+		144CD25A2F03EDBD008B749E /* WeatherService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherService.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -256,6 +258,7 @@
 		144CD21D2F03E329008B749E /* Services */ = {
 			isa = PBXGroup;
 			children = (
+				144CD25A2F03EDBD008B749E /* WeatherService.swift */,
 			);
 			path = Services;
 			sourceTree = "<group>";
@@ -518,6 +521,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				144CD25B2F03EDBD008B749E /* WeatherService.swift in Sources */,
 				144CD2512F03E71B008B749E /* CityRow.swift in Sources */,
 				144CD1F82F02C1BC008B749E /* WeatherApp.xcdatamodeld in Sources */,
 				144CD1F52F02C1BC008B749E /* Persistence.swift in Sources */,

@@ -46,9 +46,9 @@ struct ContentView: View {
                     // Cyklus přes všechna načtená města
                     ForEach(cities) { city in
                         CityRow(
-                            cityName: city.name ?? "Unknown", // CoreData stringy jsou Optional, musíme ošetřit
-                            condition: "Cloudy", // Zatím natvrdo (API doděláme)
-                            temperature: "20°"   // Zatím natvrdo
+                            cityName: city.name ?? "Unknown",
+                            lat: city.lat, // Předáváme souřadnici z Core Data
+                            lon: city.lon  // Předáváme souřadnici z Core Data
                         )
                     }
                     // Swipe to delete akce delegovaná na ViewModel

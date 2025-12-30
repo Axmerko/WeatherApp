@@ -7,45 +7,57 @@
 
 import SwiftUI
 
-// Tento struct reprezentuje jeden řádek v seznamu měst.
-// Je to "hloupá" komponenta - jen zobrazuje data, která dostane.
 struct CityRow: View {
-    // Vlastnosti, které řádek potřebuje znát
     let cityName: String
-    let condition: String // Např. "Cloudy"
-    let temperature: String // Např. "38"
+    // Nové parametry pro API
+    let lat: Double
+    let lon: Double
+    
+    // Stav pro teplotu (na začátku nevíme -> "Loading...")
+    @State private var temperatureString: String = "..."
+    @State private var condition: String = "Cloudy" // Placeholder
     
     var body: some View {
-        HStack { // Horizontální kontejner (položky vedle sebe)
-            
-            // Vlevo: Název města a stav počasí pod sebou
+        HStack {
             VStack(alignment: .leading, spacing: 4) {
                 Text(cityName)
-                    .font(.headline) // Tučnější písmo pro město
+                    .font(.headline)
                     .fontWeight(.bold)
                 
                 Text(condition)
                     .font(.subheadline)
-                    .foregroundColor(.gray) // Šedá barva pro popis
+                    .foregroundColor(.gray)
             }
             
-            Spacer() // "Pružina", která odtlačí teplotu doprava
+            Spacer()
             
-            // Vpravo: Teplota
-            Text(temperature)
-                .font(.system(size: 32)) // Velké písmo
-                .fontWeight(.light)      // Tenký řez písma (podle designu)
+            Text(temperatureString)
+                .font(.system(size: 32))
+                .fontWeight(.light)
         }
-        .padding(.vertical, 8) // Trochu vzduchu nahoře a dole
+        .padding(.vertical, 8)
+        // Jakmile se řádek objeví, spustí se tento kód
+        .task {
+            await loadWeather()
+        }
     }
-}
-
-// Náhled pro Xcode Canvas (abys viděl, jak to vypadá bez spouštění)
-struct CityRow_Previews: PreviewProvider {
-    static var previews: some View {
-        List {
-            CityRow(cityName: "Toronto", condition: "Cloudy", temperature: "38")
-            CityRow(cityName: "Brno", condition: "Rainy", temperature: "15")
+    
+    // Funkce pro zavolání naší služby
+    private func loadWeather() {
+        // Pokud nemáme souřadnice (např. 0,0), nestahujeme
+        guard lat != 0, lon != 0 else { return }
+        
+        Task {
+            do {
+                // Zavoláme WeatherService
+                let temp = try await WeatherService.shared.downloadTemperature(lat: lat, lon: lon)
+                
+                // Aktualizujeme UI (musí být na hlavním vlákně - SwiftUI to u @State řeší samo, ale pro jistotu)
+                self.temperatureString = "\(Int(temp))°"
+            } catch {
+                print("Chyba při stahování počasí: \(error)")
+                self.temperatureString = "?"
+            }
         }
     }
 }
