@@ -39,4 +39,26 @@ class WatchConnector: NSObject, WCSessionDelegate {
         // Podpora pro přepínání více hodinek
         WCSession.default.activate()
     }
+    
+    // ... zbytek třídy zůstává ...
+
+        // NOVÁ FUNKCE: Pošle celý seznam měst najednou
+        // Používáme [CityEntity] přímo z CoreData
+        func updateWatchList(cities: [CityEntity]) {
+            guard WCSession.default.isReachable else { return }
+            
+            // Převedeme Core Data objekty na jednoduché slovníky
+            let citiesData = cities.map { city in
+                return [
+                    "name": city.name ?? "Unknown",
+                    "lat": city.lat,
+                    "lon": city.lon
+                ] as [String : Any]
+            }
+            
+            // Pošleme pod klíčem "citiesList"
+            WCSession.default.sendMessage(["citiesList": citiesData], replyHandler: nil) { error in
+                print("Chyba odesílání seznamu: \(error.localizedDescription)")
+            }
+        }
 }

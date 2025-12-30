@@ -55,10 +55,7 @@ struct CityRow: View {
                     // Aktualizujeme UI
                     self.temperatureString = "\(Int(temp))°"
                     
-                    // ---------------------------------------------------------
-                    // SEM VLOŽ TENTO ŘÁDEK:
-                    WatchConnector.shared.sendToWatch(city: cityName, temp: "\(Int(temp))°")
-                    // ---------------------------------------------------------
+                   
                     
                 } catch {
                     print("Chyba při stahování počasí: \(error)")

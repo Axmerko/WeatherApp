@@ -9,16 +9,13 @@ import SwiftUI
 import CoreData
 
 struct ContentView: View {
-    // 1. Přístup k databázi přes Environment (posílá to tam systém/App soubor)
+    // 1. Přístup k databázi
     @Environment(\.managedObjectContext) private var viewContext
     
-    // 2. ViewModel - držíme ho jako @StateObject, protože View ho vlastní (vytváří)
-    // Inicializujeme ho až v initu nebo pomocí .onAppear, ale tady to uděláme "lazy" trikem
+    // 2. ViewModel pro logiku seznamu (mazání)
     @StateObject private var viewModel: MainViewModel
     
-    // 3. Načtení dat z Core Data
-    // FetchRequest se automaticky aktualizuje, když se změní data v DB.
-    // Řadíme podle jména (name) vzestupně (ascending: true).
+    // 3. Načtení dat (seřazeno podle jména)
     @FetchRequest(
         sortDescriptors: [NSSortDescriptor(keyPath: \CityEntity.name, ascending: true)],
         animation: .default)
@@ -27,40 +24,38 @@ struct ContentView: View {
     // Stav pro zobrazení okna "Add City"
     @State private var showingAddCity = false
 
-    // Vlastní inicializátor, abychom mohli správně vytvořit ViewModel s Contextem
+    // Vlastní inicializátor pro předání kontextu do ViewModelu
     init(context: NSManagedObjectContext) {
-        // Vytvoříme instanci ViewModelu a předáme mu context
         _viewModel = StateObject(wrappedValue: MainViewModel(context: context))
     }
 
     var body: some View {
         NavigationStack {
             List {
-                // Sekce s nadpisem "My Weather" podle zadání
                 Section(header: Text("My Weather")
                     .font(.title3)
                     .bold()
                     .foregroundColor(.black)
-                    .textCase(nil)) { // textCase(nil) zabrání automatickému převodu na VELKÁ PÍSMENA
+                    .textCase(nil)) {
                     
-                    // Cyklus přes všechna načtená města
+                    // Cyklus přes města
                     ForEach(cities) { city in
+                        // Řádek tabulky (stahuje si počasí sám)
                         CityRow(
                             cityName: city.name ?? "Unknown",
-                            lat: city.lat, // Předáváme souřadnici z Core Data
-                            lon: city.lon  // Předáváme souřadnici z Core Data
+                            lat: city.lat,
+                            lon: city.lon
                         )
                     }
-                    // Swipe to delete akce delegovaná na ViewModel
+                    // Mazání gestem
                     .onDelete { indexSet in
                         viewModel.deleteCity(at: indexSet, cities: cities)
                     }
                 }
             }
-            .listStyle(.insetGrouped) // Moderní vzhled seznamu (odpovídá screenshotu)
-            .navigationTitle("") // Prázdný title, nahrazen sekcí
+            .listStyle(.insetGrouped)
+            .navigationTitle("")
             .toolbar {
-                // Tlačítko + Add City vpravo nahoře
                 ToolbarItem(placement: .navigationBarTrailing) {
                     Button(action: {
                         showingAddCity = true
@@ -69,9 +64,18 @@ struct ContentView: View {
                     }
                 }
             }
-            // Zobrazení modálního okna (Sheet)
+            // Zobrazení formuláře pro přidání
             .sheet(isPresented: $showingAddCity) {
                 AddCityView(context: viewContext)
+            }
+            // --- ZDE JE TA NOVÁ ČÁST PRO HODINKY ---
+            // 1. Když se změní počet měst (přidání/smazání), pošleme nový seznam
+            .onChange(of: cities.count) { _ in
+                WatchConnector.shared.updateWatchList(cities: Array(cities))
+            }
+            // 2. Při startu aplikace taky pošleme aktuální seznam
+            .onAppear {
+                WatchConnector.shared.updateWatchList(cities: Array(cities))
             }
         }
     }

@@ -32,6 +32,7 @@
 		144CD25B2F03EDBD008B749E /* WeatherService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 144CD25A2F03EDBD008B749E /* WeatherService.swift */; };
 		144CD25D2F03F22F008B749E /* WatchConnector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 144CD25C2F03F22F008B749E /* WatchConnector.swift */; };
 		144CD2602F03FE36008B749E /* WatchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 144CD25E2F03FE36008B749E /* WatchViewModel.swift */; };
+		144CD2612F040334008B749E /* WeatherService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 144CD25A2F03EDBD008B749E /* WeatherService.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -562,6 +563,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				144CD2612F040334008B749E /* WeatherService.swift in Sources */,
 				144CD2272F03E5A6008B749E /* ContentView.swift in Sources */,
 				144CD2252F03E5A6008B749E /* WeatherAppWatchApp.swift in Sources */,
 				144CD2602F03FE36008B749E /* WatchViewModel.swift in Sources */,
