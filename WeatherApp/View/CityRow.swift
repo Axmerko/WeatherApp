@@ -43,21 +43,27 @@ struct CityRow: View {
     }
     
     // Funkce pro zavolání naší služby
-    private func loadWeather() {
-        // Pokud nemáme souřadnice (např. 0,0), nestahujeme
-        guard lat != 0, lon != 0 else { return }
-        
-        Task {
-            do {
-                // Zavoláme WeatherService
-                let temp = try await WeatherService.shared.downloadTemperature(lat: lat, lon: lon)
-                
-                // Aktualizujeme UI (musí být na hlavním vlákně - SwiftUI to u @State řeší samo, ale pro jistotu)
-                self.temperatureString = "\(Int(temp))°"
-            } catch {
-                print("Chyba při stahování počasí: \(error)")
-                self.temperatureString = "?"
+        private func loadWeather() {
+            // Pokud nemáme souřadnice (např. 0,0), nestahujeme
+            guard lat != 0, lon != 0 else { return }
+            
+            Task {
+                do {
+                    // Zavoláme WeatherService
+                    let temp = try await WeatherService.shared.downloadTemperature(lat: lat, lon: lon)
+                    
+                    // Aktualizujeme UI
+                    self.temperatureString = "\(Int(temp))°"
+                    
+                    // ---------------------------------------------------------
+                    // SEM VLOŽ TENTO ŘÁDEK:
+                    WatchConnector.shared.sendToWatch(city: cityName, temp: "\(Int(temp))°")
+                    // ---------------------------------------------------------
+                    
+                } catch {
+                    print("Chyba při stahování počasí: \(error)")
+                    self.temperatureString = "?"
+                }
             }
         }
-    }
 }

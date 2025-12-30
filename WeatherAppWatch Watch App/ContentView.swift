@@ -8,19 +8,27 @@
 import SwiftUI
 
 struct ContentView: View {
+    // Vytvoříme instanci ViewModelu, který poslouchá telefon
+    @StateObject private var viewModel = WatchViewModel()
+    
     var body: some View {
         VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
+            // Zadání: Nadpis MyWeather a teplota
+            Text("My Weather")
+                .font(.headline)
                 .foregroundColor(.accentColor)
-            Text("Hello, world!")
+            
+            Spacer()
+            
+            Text(viewModel.cityName)
+                .font(.caption)
+            
+            Text(viewModel.temperature)
+                .font(.system(size: 40))
+                .fontWeight(.bold)
+            
+            Spacer()
         }
         .padding()
-    }
-}
-
-struct ContentView_Previews: PreviewProvider {
-    static var previews: some View {
-        ContentView()
     }
 }
