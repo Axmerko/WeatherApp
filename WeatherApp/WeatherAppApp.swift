@@ -8,12 +8,14 @@
 import SwiftUI
 
 @main
-struct WeatherAppApp: App {
+struct WeatherExamApp: App {
+    // PersistenceController je vygenerovaný kód pro Core Data stack
     let persistenceController = PersistenceController.shared
 
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            // ZMĚNA ZDE: Posíláme context přímo do initu
+            ContentView(context: persistenceController.container.viewContext)
                 .environment(\.managedObjectContext, persistenceController.container.viewContext)
         }
     }

@@ -24,6 +24,8 @@
 		144CD2402F03E5A9008B749E /* WeatherAppWatch_Watch_AppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 144CD23F2F03E5A9008B749E /* WeatherAppWatch_Watch_AppUITests.swift */; };
 		144CD2422F03E5A9008B749E /* WeatherAppWatch_Watch_AppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 144CD2412F03E5A9008B749E /* WeatherAppWatch_Watch_AppUITestsLaunchTests.swift */; };
 		144CD2452F03E5A9008B749E /* WeatherAppWatch Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 144CD2222F03E5A6008B749E /* WeatherAppWatch Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		144CD2512F03E71B008B749E /* CityRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 144CD2502F03E71B008B749E /* CityRow.swift */; };
+		144CD2532F03E783008B749E /* MainViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 144CD2522F03E783008B749E /* MainViewModel.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -101,6 +103,8 @@
 		144CD23B2F03E5A9008B749E /* WeatherAppWatch Watch AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "WeatherAppWatch Watch AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		144CD23F2F03E5A9008B749E /* WeatherAppWatch_Watch_AppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherAppWatch_Watch_AppUITests.swift; sourceTree = "<group>"; };
 		144CD2412F03E5A9008B749E /* WeatherAppWatch_Watch_AppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherAppWatch_Watch_AppUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		144CD2502F03E71B008B749E /* CityRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CityRow.swift; sourceTree = "<group>"; };
+		144CD2522F03E783008B749E /* MainViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewModel.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -227,6 +231,7 @@
 			isa = PBXGroup;
 			children = (
 				144CD1ED2F02C1B8008B749E /* ContentView.swift */,
+				144CD2502F03E71B008B749E /* CityRow.swift */,
 			);
 			path = View;
 			sourceTree = "<group>";
@@ -234,6 +239,7 @@
 		144CD21C2F03E31E008B749E /* ViewModel */ = {
 			isa = PBXGroup;
 			children = (
+				144CD2522F03E783008B749E /* MainViewModel.swift */,
 			);
 			path = ViewModel;
 			sourceTree = "<group>";
@@ -503,10 +509,12 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				144CD2512F03E71B008B749E /* CityRow.swift in Sources */,
 				144CD1F82F02C1BC008B749E /* WeatherApp.xcdatamodeld in Sources */,
 				144CD1F52F02C1BC008B749E /* Persistence.swift in Sources */,
 				144CD1EE2F02C1B8008B749E /* ContentView.swift in Sources */,
 				144CD1EC2F02C1B8008B749E /* WeatherAppApp.swift in Sources */,
+				144CD2532F03E783008B749E /* MainViewModel.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
