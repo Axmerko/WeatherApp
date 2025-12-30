@@ -6,31 +6,62 @@
 //
 
 import XCTest
-@testable import WeatherApp
+import CoreData
+@testable import WeatherApp // Důležité: Zpřístupní kód naší aplikace pro testy
 
-final class WeatherAppTests: XCTestCase {
+final class WeatherExamTests: XCTestCase {
 
+    var viewModel: AddCityViewModel!
+    var context: NSManagedObjectContext!
+
+    // Tato funkce se spustí PŘED každým testem (příprava)
     override func setUpWithError() throws {
-        // Put setup code here. This method is called before the invocation of each test method in the class.
-    }
-
-    override func tearDownWithError() throws {
-        // Put teardown code here. This method is called after the invocation of each test method in the class.
-    }
-
-    func testExample() throws {
-        // This is an example of a functional test case.
-        // Use XCTAssert and related functions to verify your tests produce the correct results.
-        // Any test you write for XCTest can be annotated as throws and async.
-        // Mark your test throws to produce an unexpected failure when your test encounters an uncaught error.
-        // Mark your test async to allow awaiting for asynchronous code to complete. Check the results with assertions afterwards.
-    }
-
-    func testPerformanceExample() throws {
-        // This is an example of a performance test case.
-        self.measure {
-            // Put the code you want to measure the time of here.
+        // Použijeme in-memory databázi pro testy (neukládá na disk)
+        let container = NSPersistentContainer(name: "WeatherExam")
+        let description = NSPersistentStoreDescription()
+        description.type = NSInMemoryStoreType
+        container.persistentStoreDescriptions = [description]
+        
+        container.loadPersistentStores { _, error in
+            if let error = error {
+                fatalError("Chyba in-memory DB: \(error)")
+            }
         }
+        context = container.viewContext
+        viewModel = AddCityViewModel(context: context)
     }
 
+    // Tato funkce se spustí PO každém testu (úklid)
+    override func tearDownWithError() throws {
+        viewModel = nil
+        context = nil
+    }
+
+    // --- ZADÁNÍ: Test kontrolující lokaci v určité toleranci ---
+    func testLocationTolerance() {
+        // 1. Arrange (Nastavení vstupu)
+        viewModel.cityName = "Brno"
+        
+        // 2. Act (Provedení akce - simulace kliknutí na Check)
+        viewModel.checkCityLocation()
+        
+        // 3. Assert (Ověření výsledku)
+        // Očekávané souřadnice Brna v naší "mock" DB jsou: 49.1951, 16.6068
+        
+        // Testujeme Latitude s tolerancí 1 stupeň
+        XCTAssertEqual(
+            viewModel.foundLat,
+            49.1951,
+            accuracy: 1.0,
+            "Latitude je mimo toleranci 1 stupně!"
+        )
+        
+        // Testujeme Longitude s tolerancí 1 stupeň
+        XCTAssertEqual(
+            viewModel.foundLon,
+            16.6068,
+            accuracy: 1.0,
+            "Longitude je mimo toleranci 1 stupně!"
+        )
+    }
 }

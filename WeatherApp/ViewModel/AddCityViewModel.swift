@@ -16,8 +16,8 @@ class AddCityViewModel: ObservableObject {
     @Published var checkResult: String = "" // Text pro label pod Checkem
     
     // Uložené souřadnice po kliknutí na Check
-    private var foundLat: Double = 0.0
-    private var foundLon: Double = 0.0
+    var foundLat: Double = 0.0
+    var foundLon: Double = 0.0
     
     let viewContext: NSManagedObjectContext
     
